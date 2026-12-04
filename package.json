@@ -43,8 +43,8 @@
     "@stablelib/ed25519": "2.1.1"
   },
   "devDependencies": {
-    "@earendil-works/pi-ai": "^1.7.0",
-    "@earendil-works/pi-coding-agent": "^1.7.0",
+    "@earendil-works/pi-ai": "^1.8.0",
+    "@earendil-works/pi-coding-agent": "^1.8.0",
     "@types/bun": "^1.4.5",
     "typebox": "^1.4.7",
     "typescript": "^7.0.2"
@@ -55,6 +55,6 @@
   },
   "homepage": "https://github.com/sorinirimies/pi-figma-kit#readme",
   "dependencies": {
-    "arrow-resilience-kit": "^0.10.11"
+    "arrow-resilience-kit": "^0.10.12"
   }
 }
