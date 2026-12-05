@@ -3,6 +3,20 @@
 Generated from [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org). Do not edit by hand.
 
+## [0.3.14](https://github.com/sorinirimies/pi-figma-kit/releases/tag/v0.3.14) — 2026-12-05
+
+
+### 🐛 Fixes
+
+- Read both npm pack --json shapes in the quality gate (npm 12) ([`79c22cd`](https://github.com/sorinirimies/pi-figma-kit/commit/79c22cd888e2f3dbd57f1deb78f4cf2dfedfd8d8))
+
+### 🔧 Build & CI
+
+- Run macOS nightly in macos.yml, not on every push ([`b0d49fa`](https://github.com/sorinirimies/pi-figma-kit/commit/b0d49faa63117a8ba79b198b5fe74510bf45406c))
+
+### 🧹 Chores
+
+- Nightly dev-tooling lockfile update 2026-12-05 (not released) ([`03974a7`](https://github.com/sorinirimies/pi-figma-kit/commit/03974a70f193ed6992662cdc1d234efc87a804ac))
 ## [0.3.13](https://github.com/sorinirimies/pi-figma-kit/releases/tag/v0.3.13) — 2026-12-04
 
 
