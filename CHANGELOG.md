@@ -3,6 +3,16 @@
 Generated from [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org). Do not edit by hand.
 
+## [0.3.15](https://github.com/sorinirimies/pi-figma-kit/releases/tag/v0.3.15) — 2026-12-09
+
+
+### 🔧 Build & CI
+
+- Mirror the default branch and tags to Codeberg ([`b7d5822`](https://github.com/sorinirimies/pi-figma-kit/commit/b7d5822c29dc1a47d3eafc9361549f5652394a28))
+- Skip the Git LFS pre-push check when mirroring to Codeberg ([`a9bdedd`](https://github.com/sorinirimies/pi-figma-kit/commit/a9bdedd7e996a9a0ac03245acffc6ac1f6ac1fb6))
+- **deps:** Bump actions/setup-node from 7.1.0 to 7.2.0 (#9) ([`ed5efbc`](https://github.com/sorinirimies/pi-figma-kit/commit/ed5efbcea8fc7cfa4996bfea069e3aa9887f7bd6))
+- **deps:** Bump taiki-e/install-action from 2.90.11 to 2.90.13 (#10) ([`9d5683b`](https://github.com/sorinirimies/pi-figma-kit/commit/9d5683b571471632ba12c4b60a959c7fb2cd4f99))
+- **deps:** Bump Gitea workflow actions ([`de093e9`](https://github.com/sorinirimies/pi-figma-kit/commit/de093e94ba2a2833e07439cd840d14d1de2d46aa))
 ## [0.3.14](https://github.com/sorinirimies/pi-figma-kit/releases/tag/v0.3.14) — 2026-12-05
 
 
