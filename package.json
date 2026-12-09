@@ -55,6 +55,6 @@
   },
   "homepage": "https://github.com/sorinirimies/pi-figma-kit#readme",
   "dependencies": {
-    "arrow-resilience-kit": "^0.10.12"
+    "arrow-resilience-kit": "^0.10.13"
   }
 }

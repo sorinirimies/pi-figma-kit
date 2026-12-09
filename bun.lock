@@ -5,7 +5,7 @@
     "": {
       "name": "pi-figma-kit",
       "dependencies": {
-        "arrow-resilience-kit": "^0.10.12",
+        "arrow-resilience-kit": "^0.10.13",
       },
       "devDependencies": {
         "@earendil-works/pi-ai": "^1.8.0",
@@ -169,7 +169,7 @@
 
     "agent-base": ["agent-base@9.0.0", "", {}, "sha512-TQf59BsZnytt8GdJKLPfUZ54g/iaUL2OWDSFCCvMOhsHduDQxO8xC4PNeyIkVcA5KwL2phPSv0douC0fgWzmnA=="],
 
-    "arrow-resilience-kit": ["arrow-resilience-kit@0.10.12", "", {}, "sha512-jkEHUKFVuZG48jTgblmxOXgohggguNTCBEikjqG4lIzQjZDKosGGw5ChRK1/SIKTTD0agnf4nrAF1X6gVwROIw=="],
+    "arrow-resilience-kit": ["arrow-resilience-kit@0.10.13", "", {}, "sha512-aqdsCwyPKY/Vxc1YVgNJRgzgLHN1+F0qtwR64GLsNtv6fvTe3Yl7tMxE5rSbRS2oF5XwOeIWxE+eFeyBuAdDiQ=="],
 
     "balanced-match": ["balanced-match@4.0.4", "", {}, "sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA=="],
 
