@@ -3,6 +3,12 @@
 Generated from [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org). Do not edit by hand.
 
+## [0.3.16](https://github.com/sorinirimies/pi-figma-kit/releases/tag/v0.3.16) — 2026-12-11
+
+
+### 🧹 Chores
+
+- Nightly dev-tooling lockfile update 2026-12-10 (not released) ([`9c148f6`](https://github.com/sorinirimies/pi-figma-kit/commit/9c148f6186ce3bc147e69ddd52a100f42025c681))
 ## [0.3.15](https://github.com/sorinirimies/pi-figma-kit/releases/tag/v0.3.15) — 2026-12-09
 
 
