@@ -13,12 +13,13 @@
     "tailwind",
     "mcp"
   ],
-  "license": "MIT",
+  "license": "MIT OR Apache-2.0",
   "author": "sorinirimies",
   "files": [
     "extensions",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "LICENSE-APACHE"
   ],
   "pi": {
     "extensions": [
