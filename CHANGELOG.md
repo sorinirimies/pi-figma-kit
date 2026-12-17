@@ -3,6 +3,20 @@
 Generated from [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org). Do not edit by hand.
 
+## [0.3.17](https://github.com/sorinirimies/pi-figma-kit/releases/tag/v0.3.17) — 2026-12-17
+
+
+### 🔧 Build & CI
+
+- **deps:** Bump taiki-e/install-action from 2.90.13 to 2.90.19 (#11) ([`a1191eb`](https://github.com/sorinirimies/pi-figma-kit/commit/a1191ebbd3808733f7becb11f08c876734268988))
+- **deps:** Bump Gitea workflow actions ([`b639421`](https://github.com/sorinirimies/pi-figma-kit/commit/b639421909334c4e6168b0dc47f31b81ce776100))
+
+### 🧹 Chores
+
+- Nightly dev-tooling lockfile update 2026-12-12 (not released) ([`caf3da7`](https://github.com/sorinirimies/pi-figma-kit/commit/caf3da79f8908c1b4574d6b0b4612743ad08ffd4))
+- **license:** Dual license under MIT OR Apache-2.0 ([`971eb8b`](https://github.com/sorinirimies/pi-figma-kit/commit/971eb8bd5ac820b794fe164c1fd0d84900ceebc7))
+- Nightly dev-tooling lockfile update 2026-12-15 (not released) ([`ac8a96a`](https://github.com/sorinirimies/pi-figma-kit/commit/ac8a96a222b1fd9a8a98a71a4fee7b4e1e3dd7cb))
+- Nightly dev-tooling lockfile update 2026-12-16 (not released) ([`44b794b`](https://github.com/sorinirimies/pi-figma-kit/commit/44b794b163ca70971bc2e08a615e657c7ceabdcc))
 ## [0.3.16](https://github.com/sorinirimies/pi-figma-kit/releases/tag/v0.3.16) — 2026-12-11
 
 
