@@ -3,6 +3,22 @@
 Generated from [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org). Do not edit by hand.
 
+## [0.3.19](https://github.com/sorinirimies/pi-figma-kit/releases/tag/v0.3.19) — 2026-12-22
+
+
+### 🐛 Fixes
+
+- Update semver to address security advisory ([`fc314cc`](https://github.com/sorinirimies/pi-figma-kit/commit/fc314ccd4482f4c231eec0272fe19cc6e245aa6a))
+
+### 🔧 Build & CI
+
+- **deps:** Bump taiki-e/install-action from 2.90.19 to 2.91.3 (#12) ([`926db14`](https://github.com/sorinirimies/pi-figma-kit/commit/926db14a91ace5a37b54d2bbfc0fdf0ad0776b25))
+- **deps:** Bump Gitea workflow actions ([`4e4db84`](https://github.com/sorinirimies/pi-figma-kit/commit/4e4db84d9d82617847e67ceb9303075f09f60b88))
+
+### 🧹 Chores
+
+- Nightly dev-tooling lockfile update 2026-12-21 (not released) ([`024d339`](https://github.com/sorinirimies/pi-figma-kit/commit/024d339e646015b83aab813988241e4784f1246b))
+- Nightly dev-tooling lockfile update 2026-12-22 (not released) ([`26dbaac`](https://github.com/sorinirimies/pi-figma-kit/commit/26dbaacfae2d221e80d70925596647207ba313b4))
 ## [0.3.18](https://github.com/sorinirimies/pi-figma-kit/releases/tag/v0.3.18) — 2026-12-19
 
 
