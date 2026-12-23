@@ -3,6 +3,16 @@
 Generated from [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org). Do not edit by hand.
 
+## [0.3.20](https://github.com/sorinirimies/pi-figma-kit/releases/tag/v0.3.20) — 2026-12-23
+
+
+### 🐛 Fixes
+
+- **ci:** Reject stale dependency update artifacts ([`6f91fae`](https://github.com/sorinirimies/pi-figma-kit/commit/6f91fae0e258c4ea9e76b72d0442638d935f20b6))
+
+### 🧹 Chores
+
+- Nightly dev-tooling lockfile update 2026-12-23 (not released) ([`3249a13`](https://github.com/sorinirimies/pi-figma-kit/commit/3249a13b8effcd02b3bc8c968db492e307a2b2f3))
 ## [0.3.19](https://github.com/sorinirimies/pi-figma-kit/releases/tag/v0.3.19) — 2026-12-22
 
 
