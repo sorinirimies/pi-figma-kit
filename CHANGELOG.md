@@ -3,6 +3,28 @@
 Generated from [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org). Do not edit by hand.
 
+## [0.3.21](https://github.com/sorinirimies/pi-figma-kit/releases/tag/v0.3.21) — 2027-01-02
+
+
+### 🐛 Fixes
+
+- **ci:** Override vulnerable minimatch past its advisories ([`b91bf7c`](https://github.com/sorinirimies/pi-figma-kit/commit/b91bf7c4e9729642b89f6381343084992b3ccb58))
+
+### 🔧 Build & CI
+
+- **deps:** Bump taiki-e/install-action from 2.91.3 to 2.91.8 (#13) ([`b77e1be`](https://github.com/sorinirimies/pi-figma-kit/commit/b77e1be3ee9ed8efadac471b53ae8068ba93a558))
+- **deps:** Bump Gitea workflow actions ([`7c8c88e`](https://github.com/sorinirimies/pi-figma-kit/commit/7c8c88eaae41e2cebd073e0a281ce32440a62a90))
+
+### 🧹 Chores
+
+- Nightly dev-tooling lockfile update 2026-12-24 (not released) ([`d69b32a`](https://github.com/sorinirimies/pi-figma-kit/commit/d69b32a1e3fd9ca3bcde1a3ff311adae0aa6dcd3))
+- Nightly dev-tooling lockfile update 2026-12-25 (not released) ([`22a733a`](https://github.com/sorinirimies/pi-figma-kit/commit/22a733a1a4bf7dbb40f8bfa94f8663de1d8a1954))
+- Nightly dev-tooling lockfile update 2026-12-26 (not released) ([`5bd7295`](https://github.com/sorinirimies/pi-figma-kit/commit/5bd729560ce33ddf60d6e6d4619d16c023e22d32))
+- Nightly dev-tooling lockfile update 2026-12-28 (not released) ([`6a7810e`](https://github.com/sorinirimies/pi-figma-kit/commit/6a7810e7f7af9ce3153d8fe18050e60df31ce626))
+- Nightly dev-tooling lockfile update 2026-12-29 (not released) ([`55254e8`](https://github.com/sorinirimies/pi-figma-kit/commit/55254e865d5a3d3226ba841c2ac47a896375d8aa))
+- Nightly dev-tooling lockfile update 2026-12-30 (not released) ([`a8aa485`](https://github.com/sorinirimies/pi-figma-kit/commit/a8aa4859f0876e3dd4dfd3d6305183015565e560))
+- Nightly dev-tooling lockfile update 2026-12-31 (not released) ([`fa1686f`](https://github.com/sorinirimies/pi-figma-kit/commit/fa1686f8bd9dcdc6a95c300f28f31e887597b3f0))
+- Nightly dev-tooling lockfile update 2027-01-01 (not released) ([`951bc33`](https://github.com/sorinirimies/pi-figma-kit/commit/951bc334579397077726a036d473e12645e0efaf))
 ## [0.3.20](https://github.com/sorinirimies/pi-figma-kit/releases/tag/v0.3.20) — 2026-12-23
 
 
